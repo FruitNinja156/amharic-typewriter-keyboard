@@ -1,1 +1,10 @@
-{"name":"et-font-keyman-build","private":true,"dependencies":{"@keymanapp/kmc":"18.0.255"}}
+﻿{
+  "name": "et-font-keyman-build",
+  "private": true,
+  "dependencies": {
+    "@keymanapp/kmc": "18.0.255"
+  },
+  "overrides": {
+    "fast-xml-parser": "5.12.1"
+  }
+}

@@ -1,4 +1,4 @@
-# Amharic Typewriter (Unicode)
+﻿# Amharic Typewriter (Unicode)
 
 A free keyboard for typing Amharic with the **typewriter layout** that many Ethiopian offices learned on
 Power Ge'ez 2010 (its *Typewriter* mode), but producing **real Unicode Ethiopic text**. The text works in
@@ -13,6 +13,9 @@ Linux, Android, iOS and the web.
 > recorded by observing which characters each keystroke produced.
 
 ## Install (Windows)
+
+**Full step-by-step guide, troubleshooting and IT deployment: [INSTALL.md](INSTALL.md).**
+Security review and download checksums: [SECURITY.md](SECURITY.md).
 
 1. Install **Keyman for Windows** from <https://keyman.com/windows/>.
 2. Download [`keyboard/build/amharic_typewriter.kmp`](keyboard/build/amharic_typewriter.kmp) and
@@ -77,7 +80,7 @@ powershell -ExecutionPolicy Bypass -File tools\keyman\build.ps1
 This regenerates the source and writes `keyboard/build/amharic_typewriter.kmx` (Windows), `.js` (web and
 mobile) and `.kmp` (installable package).
 
-To run the tests, serve the `keyboard` folder (for example `python -m http.server 8765 --directory keyboard`),
+To run the tests, serve the `keyboard` folder (for example `python -m http.server 8765 --bind 127.0.0.1 --directory keyboard`, which only this PC can reach),
 open <http://localhost:8765/test/> and click **Run all recorded tests**.
 
 ## Roadmap
