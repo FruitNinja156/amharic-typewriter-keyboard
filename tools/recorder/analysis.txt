@@ -1,0 +1,770 @@
+Mark key effects (order reached from a 1st-order letter):
+  '!'   [('same', 28)]
+  '"'   [('order4', 28)]
+  '&'   [('same', 28)]
+  "'"   [('order4', 28)]
+  ')'   [('same', 28)]
+  '*'   [('same', 20)]
+  '.'   [('order2', 28)]
+  '/'   [('order3', 28)]
+  '>'   [('order2', 28)]
+  '?'   [('order3', 28)]
+  '@'   [('same', 28)]
+  '['   [('order5', 28)]
+  '\\'  [('order8', 19), ("''", 5), ('order4(other family ጓ)', 1), ('order4(other family ኳ)', 1)]
+  ']'   [('order7', 28)]
+  '^'   [('same', 28)]
+  '`'   [('same', 28)]
+  '{'   [('order5', 28)]
+  '|'   [('order8', 19), ("''", 5), ('order4(other family ጓ)', 1), ('order4(other family ኳ)', 1)]
+  '}'   [('order7', 28)]
+  '~'   [('same', 28)]
+  '='   [("'፡አ'", 1), ("'፡በ'", 1), ("'፡ጨ'", 1), ("'፡ደ'", 1)]
+  '+'   [("'.አ'", 1), ("'.በ'", 1), ("'.ጨ'", 1), ("'.ደ'", 1)]
+
+Full grid (rows = letter key, columns = mark key):
+       !   "   &   '   )   *   .   /   >   ?   @   [   \   ]   ^   `   {   |   }   ~   =   +
+a  አ   አ   ኣ   አ   ኣ   አ   አ   ኡ   ኢ   ኡ   ኢ   አ   ኤ   -   ኦ   አ   አ   ኤ   -   ኦ   አ  ፡አ  .አ
+b  በ   በ   ባ   በ   ባ   በ   በ   ቡ   ቢ   ቡ   ቢ   በ   ቤ   ቧ   ቦ   በ   በ   ቤ   ቧ   ቦ   በ  ፡በ  .በ
+c  ጨ   ጨ   ጫ   ጨ   ጫ   ጨ   ጨ   ጩ   ጪ   ጩ   ጪ   ጨ   ጬ   ጯ   ጮ   ጨ   ጨ   ጬ   ጯ   ጮ   ጨ  ፡ጨ  .ጨ
+d  ደ   ደ   ዳ   ደ   ዳ   ደ   ደ   ዱ   ዲ   ዱ   ዲ   ደ   ዴ   ዷ   ዶ   ደ   ደ   ዴ   ዷ   ዶ   ደ  ፡ደ  .ደ
+e  ፀ   ፀ   ፃ   ፀ   ፃ   ፀ   ፀ   ፁ   ፂ   ፁ   ፂ   ፀ   ፄ   -   ፆ   ፀ   ፀ   ፄ   -   ፆ   ፀ  ፡ፀ  .ፀ
+f  ፈ   ፈ   ፋ   ፈ   ፋ   ፈ   ፈ   ፉ   ፊ   ፉ   ፊ   ፈ   ፌ   ፏ   ፎ   ፈ   ፈ   ፌ   ፏ   ፎ   ፈ  ፡ፈ  .ፈ
+g  ገ   ገ   ጋ   ገ   ጋ   ገ   ገ   ጉ   ጊ   ጉ   ጊ   ገ   ጌ   ጓ   ጎ   ገ   ገ   ጌ   ጓ   ጎ   ገ  ፡ገ  .ገ
+h  ሀ   ሀ   ሃ   ሀ   ሃ   ሀ   ሀ   ሁ   ሂ   ሁ   ሂ   ሀ   ሄ   -   ሆ   ሀ   ሀ   ሄ   -   ሆ   ሀ  ፡ሀ  .ሀ
+i  ቸ   ቸ   ቻ   ቸ   ቻ   ቸ   ቸ   ቹ   ቺ   ቹ   ቺ   ቸ   ቼ   ቿ   ቾ   ቸ   ቸ   ቼ   ቿ   ቾ   ቸ  ፡ቸ  .ቸ
+j  ጀ   ጀ   ጃ   ጀ   ጃ   ጀ   ጀ   ጁ   ጂ   ጁ   ጂ   ጀ   ጄ   ጇ   ጆ   ጀ   ጀ   ጄ   ጇ   ጆ   ጀ  ፡ጀ  .ጀ
+k  ከ   ከ   ካ   ከ   ካ   ከ   ከ   ኩ   ኪ   ኩ   ኪ   ከ   ኬ   ኳ   ኮ   ከ   ከ   ኬ   ኳ   ኮ   ከ  ፡ከ  .ከ
+l  ለ   ለ   ላ   ለ   ላ   ለ   ለ   ሉ   ሊ   ሉ   ሊ   ለ   ሌ   ሏ   ሎ   ለ   ለ   ሌ   ሏ   ሎ   ለ  ፡ለ  .ለ
+m  መ   መ   ማ   መ   ማ   መ   መ   ሙ   ሚ   ሙ   ሚ   መ   ሜ   ሟ   ሞ   መ   መ   ሜ   ሟ   ሞ   መ  ፡መ  .መ
+n  ነ   ነ   ና   ነ   ና   ነ   ነ   ኑ   ኒ   ኑ   ኒ   ነ   ኔ   ኗ   ኖ   ነ   ነ   ኔ   ኗ   ኖ   ነ  ፡ነ  .ነ
+o  ጰ   ጰ   ጳ   ጰ   ጳ   ጰ   ጰ   ጱ   ጲ   ጱ   ጲ   ጰ   ጴ   ጷ   ጶ   ጰ   ጰ   ጴ   ጷ   ጶ   ጰ  ፡ጰ  .ጰ
+p  ፐ   ፐ   ፓ   ፐ   ፓ   ፐ   ፐ   ፑ   ፒ   ፑ   ፒ   ፐ   ፔ   ፗ   ፖ   ፐ   ፐ   ፔ   ፗ   ፖ   ፐ  ፡ፐ  .ፐ
+q  ቀ   ቀ   ቃ   ቀ   ቃ   ቀ   ቀ   ቁ   ቂ   ቁ   ቂ   ቀ   ቄ   ቋ   ቆ   ቀ   ቀ   ቄ   ቋ   ቆ   ቀ  ፡ቀ  .ቀ
+r  ረ   ረ   ራ   ረ   ራ   ረ   ረ   ሩ   ሪ   ሩ   ሪ   ረ   ሬ   ሯ   ሮ   ረ   ረ   ሬ   ሯ   ሮ   ረ  ፡ረ  .ረ
+s  ሰ   ሰ   ሳ   ሰ   ሳ   ሰ   ሰ   ሱ   ሲ   ሱ   ሲ   ሰ   ሴ   ሷ   ሶ   ሰ   ሰ   ሴ   ሷ   ሶ   ሰ  ፡ሰ  .ሰ
+t  ተ   ተ   ታ   ተ   ታ   ተ   ተ   ቱ   ቲ   ቱ   ቲ   ተ   ቴ   ቷ   ቶ   ተ   ተ   ቴ   ቷ   ቶ   ተ  ፡ተ  .ተ
+u  ሸ   ሸ   ሻ   ሸ   ሻ   ሸ   ?   ሹ   ሺ   ሹ   ሺ   ሸ   ሼ   ሿ   ሾ   ሸ   ሸ   ሼ   ሿ   ሾ   ሸ  ፡ሸ  .ሸ
+v  ቨ   ቨ   ቫ   ቨ   ቫ   ቨ   ?   ቩ   ቪ   ቩ   ቪ   ቨ   ቬ   ቯ   ቮ   ቨ   ቨ   ቬ   ቯ   ቮ   ቨ  ፡ቨ  .ቨ
+w  ወ   ወ   ዋ   ወ   ዋ   ወ   ?   ዉ   ዊ   ዉ   ዊ   ወ   ዌ   -   ዎ   ወ   ወ   ዌ   -   ዎ   ወ  ፡ወ  .ወ
+x  ጠ   ጠ   ጣ   ጠ   ጣ   ጠ   ?   ጡ   ጢ   ጡ   ጢ   ጠ   ጤ   ጧ   ጦ   ጠ   ጠ   ጤ   ጧ   ጦ   ጠ  ፡ጠ  .ጠ
+y  የ   የ   ያ   የ   ያ   የ   ?   ዩ   ዪ   ዩ   ዪ   የ   ዬ   -   ዮ   የ   የ   ዬ   -   ዮ   የ  ፡የ  .የ
+z  ዘ   ዘ   ዛ   ዘ   ዛ   ዘ   ?   ዙ   ዚ   ዙ   ዚ   ዘ   ዜ   ዟ   ዞ   ዘ   ዘ   ዜ   ዟ   ዞ   ዘ  ፡ዘ  .ዘ
+;  ኸ   ኸ   ኻ   ኸ   ኻ   ኸ   ?   ኹ   ኺ   ኹ   ኺ   ኸ   ኼ   ዃ   ኾ   ኸ   ኸ   ኼ   ዃ   ኾ   ኸ  ፡ኸ  .ኸ
+,  ኘ   ኘ   ኛ   ኘ   ኛ   ኘ   ?   ኙ   ኚ   ኙ   ኚ   ኘ   ኜ   ኟ   ኞ   ኘ   ኘ   ኜ   ኟ   ኞ   ኘ  ፡ኘ  .ኘ
+
+Two marks before a letter:
+  + ? l            -> .ሊ    FULL STOP + LI
+  + ? k            -> .ኪ    FULL STOP + KI
+  + ? q            -> .ቂ    FULL STOP + QI
+  + ? g            -> .ጊ    FULL STOP + GI
+  + ? h            -> .ሂ    FULL STOP + HI
+  + " l            -> .ላ    FULL STOP + LAA
+  + " k            -> .ካ    FULL STOP + KAA
+  + " q            -> .ቃ    FULL STOP + QAA
+  + " g            -> .ጋ    FULL STOP + GAA
+  + " h            -> .ሃ    FULL STOP + HAA
+  + = l            -> .፡ለ   FULL STOP + ETHIOPIC WORDSPACE + LA
+  + = k            -> .፡ከ   FULL STOP + ETHIOPIC WORDSPACE + KA
+  + = q            -> .፡ቀ   FULL STOP + ETHIOPIC WORDSPACE + QA
+  + = g            -> .፡ገ   FULL STOP + ETHIOPIC WORDSPACE + GA
+  + = h            -> .፡ሀ   FULL STOP + ETHIOPIC WORDSPACE + HA
+  + [ l            -> .ሌ    FULL STOP + LEE
+  + [ k            -> .ኬ    FULL STOP + KEE
+  + [ q            -> .ቄ    FULL STOP + QEE
+  + [ g            -> .ጌ    FULL STOP + GEE
+  + [ h            -> .ሄ    FULL STOP + HEE
+  + ] l            -> .ሎ    FULL STOP + LO
+  + ] k            -> .ኮ    FULL STOP + KO
+  + ] q            -> .ቆ    FULL STOP + QO
+  + ] g            -> .ጎ    FULL STOP + GO
+  + ] h            -> .ሆ    FULL STOP + HO
+  + ' l            -> .ላ    FULL STOP + LAA
+  + ' k            -> .ካ    FULL STOP + KAA
+  + ' q            -> .ቃ    FULL STOP + QAA
+  + ' g            -> .ጋ    FULL STOP + GAA
+  + ' h            -> .ሃ    FULL STOP + HAA
+  + . l            -> .ሉ    FULL STOP + LU
+  + . k            -> .ኩ    FULL STOP + KU
+  + . q            -> .ቁ    FULL STOP + QU
+  + . g            -> .ጉ    FULL STOP + GU
+  + . h            -> .ሁ    FULL STOP + HU
+  + / l            -> .ሊ    FULL STOP + LI
+  + / k            -> .ኪ    FULL STOP + KI
+  + / q            -> .ቂ    FULL STOP + QI
+  + / g            -> .ጊ    FULL STOP + GI
+  + / h            -> .ሂ    FULL STOP + HI
+  + { l            -> .ሌ    FULL STOP + LEE
+  + { k            -> .ኬ    FULL STOP + KEE
+  + { q            -> .ቄ    FULL STOP + QEE
+  + { g            -> .ጌ    FULL STOP + GEE
+  + { h            -> .ሄ    FULL STOP + HEE
+  + } l            -> .ሎ    FULL STOP + LO
+  + } k            -> .ኮ    FULL STOP + KO
+  + } q            -> .ቆ    FULL STOP + QO
+  + } g            -> .ጎ    FULL STOP + GO
+  + } h            -> .ሆ    FULL STOP + HO
+  + > l            -> .ሉ    FULL STOP + LU
+  + > k            -> .ኩ    FULL STOP + KU
+  + > q            -> .ቁ    FULL STOP + QU
+  + > g            -> .ጉ    FULL STOP + GU
+  + > h            -> .ሁ    FULL STOP + HU
+  = ? l            -> ፡ሊ    ETHIOPIC WORDSPACE + LI
+  = ? k            -> ፡ኪ    ETHIOPIC WORDSPACE + KI
+  = ? q            -> ፡ቂ    ETHIOPIC WORDSPACE + QI
+  = ? g            -> ፡ጊ    ETHIOPIC WORDSPACE + GI
+  = ? h            -> ፡ሂ    ETHIOPIC WORDSPACE + HI
+  = " l            -> ፡ላ    ETHIOPIC WORDSPACE + LAA
+  = " k            -> ፡ካ    ETHIOPIC WORDSPACE + KAA
+  = " q            -> ፡ቃ    ETHIOPIC WORDSPACE + QAA
+  = " g            -> ፡ጋ    ETHIOPIC WORDSPACE + GAA
+  = " h            -> ፡ሃ    ETHIOPIC WORDSPACE + HAA
+  = = l            -> ፡፡ለ   ETHIOPIC WORDSPACE + ETHIOPIC WORDSPACE + LA
+  = = k            -> ፡፡ከ   ETHIOPIC WORDSPACE + ETHIOPIC WORDSPACE + KA
+  = = q            -> ፡፡ቀ   ETHIOPIC WORDSPACE + ETHIOPIC WORDSPACE + QA
+  = = g            -> ፡፡ገ   ETHIOPIC WORDSPACE + ETHIOPIC WORDSPACE + GA
+  = = h            -> ፡፡ሀ   ETHIOPIC WORDSPACE + ETHIOPIC WORDSPACE + HA
+  = [ l            -> ፡ሌ    ETHIOPIC WORDSPACE + LEE
+  = [ k            -> ፡ኬ    ETHIOPIC WORDSPACE + KEE
+  = [ q            -> ፡ቄ    ETHIOPIC WORDSPACE + QEE
+  = [ g            -> ፡ጌ    ETHIOPIC WORDSPACE + GEE
+  = [ h            -> ፡ሄ    ETHIOPIC WORDSPACE + HEE
+  = ] l            -> ፡ሎ    ETHIOPIC WORDSPACE + LO
+  = ] k            -> ፡ኮ    ETHIOPIC WORDSPACE + KO
+  = ] q            -> ፡ቆ    ETHIOPIC WORDSPACE + QO
+  = ] g            -> ፡ጎ    ETHIOPIC WORDSPACE + GO
+  = ] h            -> ፡ሆ    ETHIOPIC WORDSPACE + HO
+  = ' l            -> ፡ላ    ETHIOPIC WORDSPACE + LAA
+  = ' k            -> ፡ካ    ETHIOPIC WORDSPACE + KAA
+  = ' q            -> ፡ቃ    ETHIOPIC WORDSPACE + QAA
+  = ' g            -> ፡ጋ    ETHIOPIC WORDSPACE + GAA
+  = ' h            -> ፡ሃ    ETHIOPIC WORDSPACE + HAA
+  = . l            -> ፡ሉ    ETHIOPIC WORDSPACE + LU
+  = . k            -> ፡ኩ    ETHIOPIC WORDSPACE + KU
+  = . q            -> ፡ቁ    ETHIOPIC WORDSPACE + QU
+  = . g            -> ፡ጉ    ETHIOPIC WORDSPACE + GU
+  = . h            -> ፡ሁ    ETHIOPIC WORDSPACE + HU
+  = / l            -> ፡ሊ    ETHIOPIC WORDSPACE + LI
+  = / k            -> ፡ኪ    ETHIOPIC WORDSPACE + KI
+  = / q            -> ፡ቂ    ETHIOPIC WORDSPACE + QI
+  = / g            -> ፡ጊ    ETHIOPIC WORDSPACE + GI
+  = / h            -> ፡ሂ    ETHIOPIC WORDSPACE + HI
+  = { l            -> ፡ሌ    ETHIOPIC WORDSPACE + LEE
+  = { k            -> ፡ኬ    ETHIOPIC WORDSPACE + KEE
+  = { q            -> ፡ቄ    ETHIOPIC WORDSPACE + QEE
+  = { g            -> ፡ጌ    ETHIOPIC WORDSPACE + GEE
+  = { h            -> ፡ሄ    ETHIOPIC WORDSPACE + HEE
+  = } l            -> ፡ሎ    ETHIOPIC WORDSPACE + LO
+  = } k            -> ፡ኮ    ETHIOPIC WORDSPACE + KO
+  = } q            -> ፡ቆ    ETHIOPIC WORDSPACE + QO
+  = } g            -> ፡ጎ    ETHIOPIC WORDSPACE + GO
+  = } h            -> ፡ሆ    ETHIOPIC WORDSPACE + HO
+  = > l            -> ፡ሉ    ETHIOPIC WORDSPACE + LU
+  = > k            -> ፡ኩ    ETHIOPIC WORDSPACE + KU
+  = > q            -> ፡ቁ    ETHIOPIC WORDSPACE + QU
+  = > g            -> ፡ጉ    ETHIOPIC WORDSPACE + GU
+  = > h            -> ፡ሁ    ETHIOPIC WORDSPACE + HU
+
+Marks with Caps Lock letters:
+  {CAPS} " a       -> ዓ     PHARYNGEAL AA
+  {CAPS} " e       -> ጻ     TSAA
+  {CAPS} " h       -> ሓ     HHAA
+  {CAPS} " j       -> ዣ     ZHAA
+  {CAPS} " q       -> ቓ     QHAA
+  {CAPS} " s       -> ሣ     SZAA
+  {CAPS} " ;       -> ኃ     XAA
+  {CAPS} ' a       -> ዓ     PHARYNGEAL AA
+  {CAPS} ' e       -> ጻ     TSAA
+  {CAPS} ' h       -> ሓ     HHAA
+  {CAPS} ' j       -> ዣ     ZHAA
+  {CAPS} ' q       -> ቓ     QHAA
+  {CAPS} ' s       -> ሣ     SZAA
+  {CAPS} ' ;       -> ኃ     XAA
+  {CAPS} . a       -> ዑ     PHARYNGEAL U
+  {CAPS} . e       -> ጹ     TSU
+  {CAPS} . h       -> ሑ     HHU
+  {CAPS} . j       -> ዡ     ZHU
+  {CAPS} . q       -> ቑ     QHU
+  {CAPS} . s       -> ሡ     SZU
+  {CAPS} . ;       -> ኁ     XU
+  {CAPS} / a       -> ዒ     PHARYNGEAL I
+  {CAPS} / e       -> ጺ     TSI
+  {CAPS} / h       -> ሒ     HHI
+  {CAPS} / j       -> ዢ     ZHI
+  {CAPS} / q       -> ቒ     QHI
+  {CAPS} / s       -> ሢ     SZI
+  {CAPS} / ;       -> ኂ     XI
+  {CAPS} > a       -> ዑ     PHARYNGEAL U
+  {CAPS} > e       -> ጹ     TSU
+  {CAPS} > h       -> ሑ     HHU
+  {CAPS} > j       -> ዡ     ZHU
+  {CAPS} > q       -> ቑ     QHU
+  {CAPS} > s       -> ሡ     SZU
+  {CAPS} > ;       -> ኁ     XU
+  {CAPS} ? a       -> ዒ     PHARYNGEAL I
+  {CAPS} ? e       -> ጺ     TSI
+  {CAPS} ? h       -> ሒ     HHI
+  {CAPS} ? j       -> ዢ     ZHI
+  {CAPS} ? q       -> ቒ     QHI
+  {CAPS} ? s       -> ሢ     SZI
+  {CAPS} ? ;       -> ኂ     XI
+  {CAPS} @ a       -> ፳ዐ    ETHIOPIC NUMBER TWENTY + PHARYNGEAL A
+  {CAPS} @ e       -> ፳ጸ    ETHIOPIC NUMBER TWENTY + TSA
+  {CAPS} @ h       -> ፳ሐ    ETHIOPIC NUMBER TWENTY + HHA
+  {CAPS} @ j       -> ፳ዠ    ETHIOPIC NUMBER TWENTY + ZHA
+  {CAPS} @ q       -> ፳ቐ    ETHIOPIC NUMBER TWENTY + QHA
+  {CAPS} @ s       -> ፳ሠ    ETHIOPIC NUMBER TWENTY + SZA
+  {CAPS} @ ;       -> ፳ኀ    ETHIOPIC NUMBER TWENTY + XA
+  {CAPS} [ a       -> ዔ     PHARYNGEAL EE
+  {CAPS} [ e       -> ጼ     TSEE
+  {CAPS} [ h       -> ሔ     HHEE
+  {CAPS} [ j       -> ዤ     ZHEE
+  {CAPS} [ q       -> ቔ     QHEE
+  {CAPS} [ s       -> ሤ     SZEE
+  {CAPS} [ ;       -> ኄ     XEE
+  {CAPS} \ a       -> (nothing)  (nothing)
+  {CAPS} \ e       -> ጿ     TSWA
+  {CAPS} \ h       -> ሗ     HHWA
+  {CAPS} \ j       -> ዧ     ZHWA
+  {CAPS} \ q       -> ቛ     QHWAA
+  {CAPS} \ s       -> ሧ     SZWA
+  {CAPS} \ ;       -> ኋ     XWAA
+  {CAPS} ] a       -> ዖ     PHARYNGEAL O
+  {CAPS} ] e       -> ጾ     TSO
+  {CAPS} ] h       -> ሖ     HHO
+  {CAPS} ] j       -> ዦ     ZHO
+  {CAPS} ] q       -> ቖ     QHO
+  {CAPS} ] s       -> ሦ     SZO
+  {CAPS} ] ;       -> ኆ     XO
+  {CAPS} ^ a       -> ፷ዐ    ETHIOPIC NUMBER SIXTY + PHARYNGEAL A
+  {CAPS} ^ e       -> ፷ጸ    ETHIOPIC NUMBER SIXTY + TSA
+  {CAPS} ^ h       -> ፷ሐ    ETHIOPIC NUMBER SIXTY + HHA
+  {CAPS} ^ j       -> ፷ዠ    ETHIOPIC NUMBER SIXTY + ZHA
+  {CAPS} ^ q       -> ፷ቐ    ETHIOPIC NUMBER SIXTY + QHA
+  {CAPS} ^ s       -> ፷ሠ    ETHIOPIC NUMBER SIXTY + SZA
+  {CAPS} ^ ;       -> ፷ኀ    ETHIOPIC NUMBER SIXTY + XA
+  {CAPS} ` a       -> ዐ     PHARYNGEAL A
+  {CAPS} ` e       -> ጸ     TSA
+  {CAPS} ` h       -> ሐ     HHA
+  {CAPS} ` j       -> ዠ     ZHA
+  {CAPS} ` q       -> ቐ     QHA
+  {CAPS} ` s       -> ሠ     SZA
+  {CAPS} ` ;       -> ኀ     XA
+  {CAPS} { a       -> ዔ     PHARYNGEAL EE
+  {CAPS} { e       -> ጼ     TSEE
+  {CAPS} { h       -> ሔ     HHEE
+  {CAPS} { j       -> ዤ     ZHEE
+  {CAPS} { q       -> ቔ     QHEE
+  {CAPS} { s       -> ሤ     SZEE
+  {CAPS} { ;       -> ኄ     XEE
+  {CAPS} | a       -> (nothing)  (nothing)
+  {CAPS} | e       -> ጿ     TSWA
+  {CAPS} | h       -> ሗ     HHWA
+  {CAPS} | j       -> ዧ     ZHWA
+  {CAPS} | q       -> ቛ     QHWAA
+  {CAPS} | s       -> ሧ     SZWA
+  {CAPS} | ;       -> ኋ     XWAA
+  {CAPS} } a       -> ዖ     PHARYNGEAL O
+  {CAPS} } e       -> ጾ     TSO
+  {CAPS} } h       -> ሖ     HHO
+  {CAPS} } j       -> ዦ     ZHO
+  {CAPS} } q       -> ቖ     QHO
+  {CAPS} } s       -> ሦ     SZO
+  {CAPS} } ;       -> ኆ     XO
+  {CAPS} ~ a       -> ዐ     PHARYNGEAL A
+  {CAPS} ~ e       -> ጸ     TSA
+  {CAPS} ~ h       -> ሐ     HHA
+  {CAPS} ~ j       -> ዠ     ZHA
+  {CAPS} ~ q       -> ቐ     QHA
+  {CAPS} ~ s       -> ሠ     SZA
+  {CAPS} ~ ;       -> ኀ     XA
+  {CAPS} = a       -> ፡ዐ    ETHIOPIC WORDSPACE + PHARYNGEAL A
+  {CAPS} = e       -> ፡ጸ    ETHIOPIC WORDSPACE + TSA
+  {CAPS} = h       -> ፡ሐ    ETHIOPIC WORDSPACE + HHA
+  {CAPS} = j       -> ፡ዠ    ETHIOPIC WORDSPACE + ZHA
+  {CAPS} = q       -> ፡ቐ    ETHIOPIC WORDSPACE + QHA
+  {CAPS} = s       -> ፡ሠ    ETHIOPIC WORDSPACE + SZA
+  {CAPS} = ;       -> ፡ኀ    ETHIOPIC WORDSPACE + XA
+  {CAPS} + a       -> .ዐ    FULL STOP + PHARYNGEAL A
+  {CAPS} + e       -> .ጸ    FULL STOP + TSA
+  {CAPS} + h       -> .ሐ    FULL STOP + HHA
+  {CAPS} + j       -> .ዠ    FULL STOP + ZHA
+  {CAPS} + q       -> .ቐ    FULL STOP + QHA
+  {CAPS} + s       -> .ሠ    FULL STOP + SZA
+  {CAPS} + ;       -> .ኀ    FULL STOP + XA
+  {CAPS} . A       -> ዑ     PHARYNGEAL U
+  {CAPS} . E       -> ጹ     TSU
+  {CAPS} . H       -> ሑ     HHU
+  {CAPS} . J       -> ዡ     ZHU
+  {CAPS} . Q       -> ቑ     QHU
+  {CAPS} . S       -> ሡ     SZU
+  {CAPS} . :       -> ኁ     XU
+  {CAPS} / A       -> ዒ     PHARYNGEAL I
+  {CAPS} / E       -> ጺ     TSI
+  {CAPS} / H       -> ሒ     HHI
+  {CAPS} / J       -> ዢ     ZHI
+  {CAPS} / Q       -> ቒ     QHI
+  {CAPS} / S       -> ሢ     SZI
+  {CAPS} / :       -> ኂ     XI
+  {CAPS} ' A       -> ዓ     PHARYNGEAL AA
+  {CAPS} ' E       -> ጻ     TSAA
+  {CAPS} ' H       -> ሓ     HHAA
+  {CAPS} ' J       -> ዣ     ZHAA
+  {CAPS} ' Q       -> ቓ     QHAA
+  {CAPS} ' S       -> ሣ     SZAA
+  {CAPS} ' :       -> ኃ     XAA
+  {CAPS} [ A       -> ዔ     PHARYNGEAL EE
+  {CAPS} [ E       -> ጼ     TSEE
+  {CAPS} [ H       -> ሔ     HHEE
+  {CAPS} [ J       -> ዤ     ZHEE
+  {CAPS} [ Q       -> ቔ     QHEE
+  {CAPS} [ S       -> ሤ     SZEE
+  {CAPS} [ :       -> ኄ     XEE
+  {CAPS} ] A       -> ዖ     PHARYNGEAL O
+  {CAPS} ] E       -> ጾ     TSO
+  {CAPS} ] H       -> ሖ     HHO
+  {CAPS} ] J       -> ዦ     ZHO
+  {CAPS} ] Q       -> ቖ     QHO
+  {CAPS} ] S       -> ሦ     SZO
+  {CAPS} ] :       -> ኆ     XO
+  {CAPS} \ A       -> (nothing)  (nothing)
+  {CAPS} \ E       -> ጿ     TSWA
+  {CAPS} \ H       -> ሗ     HHWA
+  {CAPS} \ J       -> ዧ     ZHWA
+  {CAPS} \ Q       -> ቛ     QHWAA
+  {CAPS} \ S       -> ሧ     SZWA
+  {CAPS} \ :       -> ኋ     XWAA
+
+Marks before 6th-order (Shift) letters:
+  = A              -> ፡እ    ETHIOPIC WORDSPACE + GLOTTAL E
+  = B              -> ፡ብ    ETHIOPIC WORDSPACE + BE
+  = C              -> ፡ጭ    ETHIOPIC WORDSPACE + CHE
+  = D              -> ፡ድ    ETHIOPIC WORDSPACE + DE
+  = E              -> ፡ፅ    ETHIOPIC WORDSPACE + TZE
+  = F              -> ፡ፍ    ETHIOPIC WORDSPACE + FE
+  = G              -> ፡ግ    ETHIOPIC WORDSPACE + GE
+  = H              -> ፡ህ    ETHIOPIC WORDSPACE + HE
+  = I              -> ፡ች    ETHIOPIC WORDSPACE + CE
+  = J              -> ፡ጅ    ETHIOPIC WORDSPACE + JE
+  = K              -> ፡ክ    ETHIOPIC WORDSPACE + KE
+  = L              -> ፡ል    ETHIOPIC WORDSPACE + LE
+  = M              -> ፡ም    ETHIOPIC WORDSPACE + ME
+  = N              -> ፡ን    ETHIOPIC WORDSPACE + NE
+  = O              -> ፡ጵ    ETHIOPIC WORDSPACE + PHE
+  = P              -> ፡ፕ    ETHIOPIC WORDSPACE + PE
+  = Q              -> ፡ቅ    ETHIOPIC WORDSPACE + QE
+  = R              -> ፡ር    ETHIOPIC WORDSPACE + RE
+  = S              -> ፡ስ    ETHIOPIC WORDSPACE + SE
+  = T              -> ፡ት    ETHIOPIC WORDSPACE + TE
+  = U              -> ፡ሽ    ETHIOPIC WORDSPACE + SHE
+  = V              -> ፡ቭ    ETHIOPIC WORDSPACE + VE
+  = W              -> ፡ው    ETHIOPIC WORDSPACE + WE
+  = X              -> ፡ጥ    ETHIOPIC WORDSPACE + THE
+  = Y              -> ፡ይ    ETHIOPIC WORDSPACE + YE
+  = Z              -> ፡ዝ    ETHIOPIC WORDSPACE + ZE
+  = :              -> ፡ኽ    ETHIOPIC WORDSPACE + KXE
+  = <              -> ፡ኝ    ETHIOPIC WORDSPACE + NYE
+  [ A              -> ኤ     GLOTTAL EE
+  [ B              -> ቤ     BEE
+  [ C              -> ጬ     CHEE
+  [ D              -> ዴ     DEE
+  [ E              -> ፄ     TZEE
+  [ F              -> ፌ     FEE
+  [ G              -> ጌ     GEE
+  [ H              -> ሄ     HEE
+  [ I              -> ቼ     CEE
+  [ J              -> ጄ     JEE
+  [ K              -> ኬ     KEE
+  [ L              -> ሌ     LEE
+  [ M              -> ሜ     MEE
+  [ N              -> ኔ     NEE
+  [ O              -> ጴ     PHEE
+  [ P              -> ፔ     PEE
+  [ Q              -> ቄ     QEE
+  [ R              -> ሬ     REE
+  [ S              -> ሴ     SEE
+  [ T              -> ቴ     TEE
+  [ U              -> ሼ     SHEE
+  [ V              -> ቬ     VEE
+  [ W              -> ዌ     WEE
+  [ X              -> ጤ     THEE
+  [ Y              -> ዬ     YEE
+  [ Z              -> ዜ     ZEE
+  [ :              -> ኼ     KXEE
+  [ <              -> ኜ     NYEE
+  ] A              -> ኦ     GLOTTAL O
+  ] B              -> ቦ     BO
+  ] C              -> ጮ     CHO
+  ] D              -> ዶ     DO
+  ] E              -> ፆ     TZO
+  ] F              -> ፎ     FO
+  ] G              -> ጎ     GO
+  ] H              -> ሆ     HO
+  ] I              -> ቾ     CO
+  ] J              -> ጆ     JO
+  ] K              -> ኮ     KO
+  ] L              -> ሎ     LO
+  ] M              -> ሞ     MO
+  ] N              -> ኖ     NO
+  ] O              -> ጶ     PHO
+  ] P              -> ፖ     PO
+  ] Q              -> ቆ     QO
+  ] R              -> ሮ     RO
+  ] S              -> ሶ     SO
+  ] T              -> ቶ     TO
+  ] U              -> ሾ     SHO
+  ] V              -> ቮ     VO
+  ] W              -> ዎ     WO
+  ] X              -> ጦ     THO
+  ] Y              -> ዮ     YO
+  ] Z              -> ዞ     ZO
+  ] :              -> ኾ     KXO
+  ] <              -> ኞ     NYO
+  ' :              -> ኻ     KXAA
+  ' <              -> ኛ     NYAA
+  . A              -> ኡ     GLOTTAL U
+  . B              -> ቡ     BU
+  . C              -> ጩ     CHU
+  . D              -> ዱ     DU
+  . E              -> ፁ     TZU
+  . F              -> ፉ     FU
+  . G              -> ጉ     GU
+  . H              -> ሁ     HU
+  . I              -> ቹ     CU
+  . J              -> ጁ     JU
+  . K              -> ኩ     KU
+  . L              -> ሉ     LU
+  . M              -> ሙ     MU
+  . N              -> ኑ     NU
+  . O              -> ጱ     PHU
+  . P              -> ፑ     PU
+  . Q              -> ቁ     QU
+  . R              -> ሩ     RU
+  . S              -> ሱ     SU
+  . T              -> ቱ     TU
+  . U              -> ሹ     SHU
+  . V              -> ቩ     VU
+  . W              -> ዉ     WU
+  . X              -> ጡ     THU
+  . Y              -> ዩ     YU
+  . Z              -> ዙ     ZU
+  . :              -> ኹ     KXU
+  . <              -> ኙ     NYU
+  / A              -> ኢ     GLOTTAL I
+  / B              -> ቢ     BI
+  / C              -> ጪ     CHI
+  / D              -> ዲ     DI
+  / E              -> ፂ     TZI
+  / F              -> ፊ     FI
+  / G              -> ጊ     GI
+  / H              -> ሂ     HI
+  / I              -> ቺ     CI
+  / J              -> ጂ     JI
+  / K              -> ኪ     KI
+  / L              -> ሊ     LI
+  / M              -> ሚ     MI
+  / N              -> ኒ     NI
+  / O              -> ጲ     PHI
+  / P              -> ፒ     PI
+  / Q              -> ቂ     QI
+  / R              -> ሪ     RI
+  / S              -> ሲ     SI
+  / T              -> ቲ     TI
+  / U              -> ሺ     SHI
+  / V              -> ቪ     VI
+  / W              -> ዊ     WI
+  / X              -> ጢ     THI
+  / Y              -> ዪ     YI
+  / Z              -> ዚ     ZI
+  / :              -> ኺ     KXI
+  / <              -> ኚ     NYI
+  + A              -> .እ    FULL STOP + GLOTTAL E
+  + B              -> .ብ    FULL STOP + BE
+  + C              -> .ጭ    FULL STOP + CHE
+  + D              -> .ድ    FULL STOP + DE
+  + E              -> .ፅ    FULL STOP + TZE
+  + F              -> .ፍ    FULL STOP + FE
+  + G              -> .ግ    FULL STOP + GE
+  + H              -> .ህ    FULL STOP + HE
+  + I              -> .ች    FULL STOP + CE
+  + J              -> .ጅ    FULL STOP + JE
+  + K              -> .ክ    FULL STOP + KE
+  + L              -> .ል    FULL STOP + LE
+  + M              -> .ም    FULL STOP + ME
+  + N              -> .ን    FULL STOP + NE
+  + O              -> .ጵ    FULL STOP + PHE
+  + P              -> .ፕ    FULL STOP + PE
+  + Q              -> .ቅ    FULL STOP + QE
+  + R              -> .ር    FULL STOP + RE
+  + S              -> .ስ    FULL STOP + SE
+  + T              -> .ት    FULL STOP + TE
+  + U              -> .ሽ    FULL STOP + SHE
+  + V              -> .ቭ    FULL STOP + VE
+  + W              -> .ው    FULL STOP + WE
+  + X              -> .ጥ    FULL STOP + THE
+  + Y              -> .ይ    FULL STOP + YE
+  + Z              -> .ዝ    FULL STOP + ZE
+  + :              -> .ኽ    FULL STOP + KXE
+  + <              -> .ኝ    FULL STOP + NYE
+  { A              -> ኤ     GLOTTAL EE
+  { B              -> ቤ     BEE
+  { C              -> ጬ     CHEE
+  { D              -> ዴ     DEE
+  { E              -> ፄ     TZEE
+  { F              -> ፌ     FEE
+  { G              -> ጌ     GEE
+  { H              -> ሄ     HEE
+  { I              -> ቼ     CEE
+  { J              -> ጄ     JEE
+  { K              -> ኬ     KEE
+  { L              -> ሌ     LEE
+  { M              -> ሜ     MEE
+  { N              -> ኔ     NEE
+  { O              -> ጴ     PHEE
+  { P              -> ፔ     PEE
+  { Q              -> ቄ     QEE
+  { R              -> ሬ     REE
+  { S              -> ሴ     SEE
+  { T              -> ቴ     TEE
+  { U              -> ሼ     SHEE
+  { V              -> ቬ     VEE
+  { W              -> ዌ     WEE
+  { X              -> ጤ     THEE
+  { Y              -> ዬ     YEE
+  { Z              -> ዜ     ZEE
+  { :              -> ኼ     KXEE
+  { <              -> ኜ     NYEE
+  } A              -> ኦ     GLOTTAL O
+  } B              -> ቦ     BO
+  } C              -> ጮ     CHO
+  } D              -> ዶ     DO
+  } E              -> ፆ     TZO
+  } F              -> ፎ     FO
+  } G              -> ጎ     GO
+  } H              -> ሆ     HO
+  } I              -> ቾ     CO
+  } J              -> ጆ     JO
+  } K              -> ኮ     KO
+  } L              -> ሎ     LO
+  } M              -> ሞ     MO
+  } N              -> ኖ     NO
+  } O              -> ጶ     PHO
+  } P              -> ፖ     PO
+  } Q              -> ቆ     QO
+  } R              -> ሮ     RO
+  } S              -> ሶ     SO
+  } T              -> ቶ     TO
+  } U              -> ሾ     SHO
+  } V              -> ቮ     VO
+  } W              -> ዎ     WO
+  } X              -> ጦ     THO
+  } Y              -> ዮ     YO
+  } Z              -> ዞ     ZO
+  } :              -> ኾ     KXO
+  } <              -> ኞ     NYO
+  " :              -> ኻ     KXAA
+  " <              -> ኛ     NYAA
+  > A              -> ኡ     GLOTTAL U
+  > B              -> ቡ     BU
+  > C              -> ጩ     CHU
+  > D              -> ዱ     DU
+  > E              -> ፁ     TZU
+  > F              -> ፉ     FU
+  > G              -> ጉ     GU
+  > H              -> ሁ     HU
+  > I              -> ቹ     CU
+  > J              -> ጁ     JU
+  > K              -> ኩ     KU
+  > L              -> ሉ     LU
+  > M              -> ሙ     MU
+  > N              -> ኑ     NU
+  > O              -> ጱ     PHU
+  > P              -> ፑ     PU
+  > Q              -> ቁ     QU
+  > R              -> ሩ     RU
+  > S              -> ሱ     SU
+  > T              -> ቱ     TU
+  > U              -> ሹ     SHU
+  > V              -> ቩ     VU
+  > W              -> ዉ     WU
+  > X              -> ጡ     THU
+  > Y              -> ዩ     YU
+  > Z              -> ዙ     ZU
+  > :              -> ኹ     KXU
+  > <              -> ኙ     NYU
+  ? A              -> ኢ     GLOTTAL I
+  ? B              -> ቢ     BI
+  ? C              -> ጪ     CHI
+  ? D              -> ዲ     DI
+  ? E              -> ፂ     TZI
+  ? F              -> ፊ     FI
+  ? G              -> ጊ     GI
+  ? H              -> ሂ     HI
+  ? I              -> ቺ     CI
+  ? J              -> ጂ     JI
+  ? K              -> ኪ     KI
+  ? L              -> ሊ     LI
+  ? M              -> ሚ     MI
+  ? N              -> ኒ     NI
+  ? O              -> ጲ     PHI
+  ? P              -> ፒ     PI
+  ? Q              -> ቂ     QI
+  ? R              -> ሪ     RI
+  ? S              -> ሲ     SI
+  ? T              -> ቲ     TI
+  ? U              -> ሺ     SHI
+  ? V              -> ቪ     VI
+  ? W              -> ዊ     WI
+  ? X              -> ጢ     THI
+  ? Y              -> ዪ     YI
+  ? Z              -> ዚ     ZI
+  ? :              -> ኺ     KXI
+  ? <              -> ኚ     NYI
+  ' A              -> ኣ     GLOTTAL AA
+  ' B              -> ባ     BAA
+  ' C              -> ጫ     CHAA
+  ' D              -> ዳ     DAA
+  ' E              -> ፃ     TZAA
+  ' F              -> ፋ     FAA
+  ' G              -> ጋ     GAA
+  ' H              -> ሃ     HAA
+  ' I              -> ቻ     CAA
+  ' J              -> ጃ     JAA
+  ' K              -> ካ     KAA
+  ' L              -> ላ     LAA
+  ' M              -> ማ     MAA
+  ' N              -> ና     NAA
+  ' O              -> ጳ     PHAA
+  ' P              -> ፓ     PAA
+  ' Q              -> ቃ     QAA
+  ' R              -> ራ     RAA
+  ' S              -> ሳ     SAA
+  ' T              -> ታ     TAA
+  ' U              -> ሻ     SHAA
+  ' V              -> ቫ     VAA
+  ' W              -> ዋ     WAA
+  ' X              -> ጣ     THAA
+  ' Y              -> ያ     YAA
+  ' Z              -> ዛ     ZAA
+  " A              -> ኣ     GLOTTAL AA
+  " B              -> ባ     BAA
+  " C              -> ጫ     CHAA
+  " D              -> ዳ     DAA
+  " E              -> ፃ     TZAA
+  " F              -> ፋ     FAA
+  " G              -> ጋ     GAA
+  " H              -> ሃ     HAA
+  " I              -> ቻ     CAA
+  " J              -> ጃ     JAA
+  " K              -> ካ     KAA
+  " L              -> ላ     LAA
+  " M              -> ማ     MAA
+  " N              -> ና     NAA
+  " O              -> ጳ     PHAA
+  " P              -> ፓ     PAA
+  " Q              -> ቃ     QAA
+  " R              -> ራ     RAA
+  " S              -> ሳ     SAA
+  " T              -> ታ     TAA
+  " U              -> ሻ     SHAA
+  " V              -> ቫ     VAA
+  " W              -> ዋ     WAA
+  " X              -> ጣ     THAA
+  " Y              -> ያ     YAA
+  " Z              -> ዛ     ZAA
+  \ A              -> (nothing)  (nothing)
+  \ B              -> ቧ     BWA
+  \ C              -> ጯ     CHWA
+  \ D              -> ዷ     DWA
+  \ E              -> (nothing)  (nothing)
+  \ F              -> ፏ     FWA
+  \ G              -> ጓ     GWAA
+  \ H              -> (nothing)  (nothing)
+  \ I              -> ቿ     CWA
+  \ J              -> ጇ     JWA
+  \ K              -> ኳ     KWAA
+  \ L              -> ሏ     LWA
+  \ M              -> ሟ     MWA
+  \ N              -> ኗ     NWA
+  \ O              -> ጷ     PHWA
+  \ P              -> ፗ     PWA
+  \ Q              -> ቋ     QWAA
+  \ R              -> ሯ     RWA
+  \ S              -> ሷ     SWA
+  \ T              -> ቷ     TWA
+  \ U              -> ሿ     SHWA
+  \ V              -> ቯ     VWA
+  \ W              -> (nothing)  (nothing)
+  \ X              -> ጧ     THWA
+  \ Y              -> (nothing)  (nothing)
+  \ Z              -> ዟ     ZWA
+  \ :              -> ዃ     KXWAA
+  \ <              -> ኟ     NYWA
+  | A              -> (nothing)  (nothing)
+  | B              -> ቧ     BWA
+  | C              -> ጯ     CHWA
+  | D              -> ዷ     DWA
+  | E              -> (nothing)  (nothing)
+  | F              -> ፏ     FWA
+  | G              -> ጓ     GWAA
+  | H              -> (nothing)  (nothing)
+  | I              -> ቿ     CWA
+  | J              -> ጇ     JWA
+  | K              -> ኳ     KWAA
+  | L              -> ሏ     LWA
+  | M              -> ሟ     MWA
+  | N              -> ኗ     NWA
+  | O              -> ጷ     PHWA
+  | P              -> ፗ     PWA
+  | Q              -> ቋ     QWAA
+  | R              -> ሯ     RWA
+  | S              -> ሷ     SWA
+  | T              -> ቷ     TWA
+  | U              -> ሿ     SHWA
+  | V              -> ቯ     VWA
+  | W              -> (nothing)  (nothing)
+  | X              -> ጧ     THWA
+  | Y              -> (nothing)  (nothing)
+  | Z              -> ዟ     ZWA
+  | :              -> ዃ     KXWAA
+  | <              -> ኟ     NYWA
+
+Letter then mark:
+  l "              -> ለ     LA
+  k "              -> ከ     KA
+  l '              -> ለ     LA
+  k '              -> ከ     KA
+  l .              -> ለ     LA
+  k .              -> ከ     KA
+  l /              -> ለ     LA
+  k /              -> ከ     KA
+  l >              -> ለ     LA
+  k >              -> ከ     KA
+  l ?              -> ለ     LA
+  k ?              -> ከ     KA
+  l @              -> ለ     LA
+  k @              -> ከ     KA
+  l [              -> ለ     LA
+  k [              -> ከ     KA
+  l \              -> ለ     LA
+  k \              -> ከ     KA
+  l ]              -> ለ     LA
+  k ]              -> ከ     KA
+  l ^              -> ለ     LA
+  k ^              -> ከ     KA
+  l `              -> ለ     LA
+  k `              -> ከ     KA
+  l {              -> ለ     LA
+  k {              -> ከ     KA
+  l |              -> ለ     LA
+  k |              -> ከ     KA
+  l }              -> ለ     LA
+  k }              -> ከ     KA
+  l ~              -> ለ     LA
+  k ~              -> ከ     KA
+  l =              -> ለ፡    LA + ETHIOPIC WORDSPACE
+  k =              -> ከ፡    KA + ETHIOPIC WORDSPACE
+  l +              -> ለ.    LA + FULL STOP
+  k +              -> ከ.    KA + FULL STOP
+
+Saved layout-recorded.json with 1528 recorded sequences

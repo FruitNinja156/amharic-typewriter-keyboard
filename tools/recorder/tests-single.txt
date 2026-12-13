@@ -1,0 +1,189 @@
+# Phase 1: each key alone (Caps Lock off), then each key with Caps Lock on
+!
+"
+#
+$
+%
+&
+'
+(
+)
+*
++
+,
+-
+.
+/
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+:
+;
+<
+=
+>
+?
+@
+A
+B
+C
+D
+E
+F
+G
+H
+I
+J
+K
+L
+M
+N
+O
+P
+Q
+R
+S
+T
+U
+V
+W
+X
+Y
+Z
+[
+\
+]
+^
+_
+`
+a
+b
+c
+d
+e
+f
+g
+h
+i
+j
+k
+l
+m
+n
+o
+p
+q
+r
+s
+t
+u
+v
+w
+x
+y
+z
+{
+|
+}
+~
+{CAPS} !
+{CAPS} "
+{CAPS} #
+{CAPS} $
+{CAPS} %
+{CAPS} &
+{CAPS} '
+{CAPS} (
+{CAPS} )
+{CAPS} *
+{CAPS} +
+{CAPS} ,
+{CAPS} -
+{CAPS} .
+{CAPS} /
+{CAPS} 0
+{CAPS} 1
+{CAPS} 2
+{CAPS} 3
+{CAPS} 4
+{CAPS} 5
+{CAPS} 6
+{CAPS} 7
+{CAPS} 8
+{CAPS} 9
+{CAPS} :
+{CAPS} ;
+{CAPS} <
+{CAPS} =
+{CAPS} >
+{CAPS} ?
+{CAPS} @
+{CAPS} A
+{CAPS} B
+{CAPS} C
+{CAPS} D
+{CAPS} E
+{CAPS} F
+{CAPS} G
+{CAPS} H
+{CAPS} I
+{CAPS} J
+{CAPS} K
+{CAPS} L
+{CAPS} M
+{CAPS} N
+{CAPS} O
+{CAPS} P
+{CAPS} Q
+{CAPS} R
+{CAPS} S
+{CAPS} T
+{CAPS} U
+{CAPS} V
+{CAPS} W
+{CAPS} X
+{CAPS} Y
+{CAPS} Z
+{CAPS} [
+{CAPS} \
+{CAPS} ]
+{CAPS} ^
+{CAPS} _
+{CAPS} `
+{CAPS} a
+{CAPS} b
+{CAPS} c
+{CAPS} d
+{CAPS} e
+{CAPS} f
+{CAPS} g
+{CAPS} h
+{CAPS} i
+{CAPS} j
+{CAPS} k
+{CAPS} l
+{CAPS} m
+{CAPS} n
+{CAPS} o
+{CAPS} p
+{CAPS} q
+{CAPS} r
+{CAPS} s
+{CAPS} t
+{CAPS} u
+{CAPS} v
+{CAPS} w
+{CAPS} x
+{CAPS} y
+{CAPS} z
+{CAPS} {
+{CAPS} |
+{CAPS} }
+{CAPS} ~

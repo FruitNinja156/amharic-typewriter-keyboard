@@ -1,0 +1,100 @@
+﻿<!DOCTYPE html>
+<html lang="am">
+<head>
+<meta charset="utf-8">
+<title>Amharic Typewriter - test bed</title>
+<style>
+  body { font-family: "Segoe UI", sans-serif; margin: 24px; background: #fafafa; }
+  textarea { width: 100%; height: 160px; font: 28px "Nyala", "Abyssinica SIL", "Noto Sans Ethiopic", serif; }
+  #status { color: #555; margin: 8px 0; }
+  code { background: #eee; padding: 1px 4px; }
+</style>
+<script src="https://s.keyman.com/kmw/engine/18.0.255/keymanweb.js"></script>
+</head>
+<body>
+<h2>Amharic Typewriter (Unicode) - test bed</h2>
+<p>Runs the compiled keyboard (<code>../build/amharic_typewriter.js</code>) in Keyman's web engine, independent of
+Windows input settings. Click in the box and type: <code>h</code> then <code>.</code> <code>l</code> should give ሀሉ.</p>
+<div id="status">Loading Keyman web engine…</div>
+<p><button id="run">Run all recorded tests</button> compares the keyboard with every key sequence recorded
+from Power Ge'ez 2010 (<code>layout-recorded.json</code>). Switch Windows to English before typing here by hand,
+so Windows' own input method doesn't interfere.</p>
+<pre id="report"></pre>
+<textarea id="t" autofocus></textarea>
+<script>
+// Simulated key presses with real key codes (US keyboard), so the test doesn't depend on the OS keyboard.
+const VK = {};
+'abcdefghijklmnopqrstuvwxyz'.split('').forEach(c => {
+  VK[c] = ['Key' + c.toUpperCase(), c.toUpperCase().charCodeAt(0), false];
+  VK[c.toUpperCase()] = ['Key' + c.toUpperCase(), c.toUpperCase().charCodeAt(0), true];
+});
+'0123456789'.split('').forEach(c => VK[c] = ['Digit' + c, 48 + +c, false]);
+')!@#$%^&*('.split('').forEach((c, i) => VK[c] = ['Digit' + i, 48 + i, true]);
+[['`', '~', 'Backquote', 192], ['-', '_', 'Minus', 189], ['=', '+', 'Equal', 187], ['[', '{', 'BracketLeft', 219],
+ [']', '}', 'BracketRight', 221], ['\\', '|', 'Backslash', 220], [';', ':', 'Semicolon', 186], ["'", '"', 'Quote', 222],
+ [',', '<', 'Comma', 188], ['.', '>', 'Period', 190], ['/', '?', 'Slash', 191]]
+  .forEach(([p, s, code, kc]) => { VK[p] = [code, kc, false]; VK[s] = [code, kc, true]; });
+
+// Type a recorded sequence such as "' l" or "{CAPS} . h" and return what the box contains.
+function sim(seq) {
+  const t = document.getElementById('t');
+  t.focus(); t.value = ''; t.setSelectionRange(0, 0);
+  if (keyman.resetContext) keyman.resetContext();
+  let caps = false;
+  for (const tok of seq.split(' ').filter(Boolean)) {
+    if (tok === '{CAPS}') { caps = !caps; continue; }
+    const [code, kc, shift] = VK[tok];
+    const init = { key: tok, code, keyCode: kc, which: kc, shiftKey: shift, bubbles: true, cancelable: true, modifierCapsLock: caps };
+    t.dispatchEvent(new KeyboardEvent('keydown', init));
+    t.dispatchEvent(new KeyboardEvent('keypress', { ...init, charCode: tok.charCodeAt(0) }));
+    t.dispatchEvent(new KeyboardEvent('keyup', init));
+  }
+  return t.value;
+}
+
+// Differences that are deliberate improvements over Power Ge'ez.
+function intended(test) {
+  if (/(^|\s)= =/.test(test)) return '= = types ። (Power Ge\'ez typed two ፡)';
+  if (/^(\{CAPS\} )?[\\|] [aehwyAEHWY]$/.test(test)) return 'letter kept (Power Ge\'ez deleted it)';
+  return null;
+}
+
+async function runAll() {
+  const rec = await fetch('layout-recorded.json?nc=' + Date.now()).then(r => r.json());
+  const lines = []; let same = 0, planned = 0;
+  for (const [test, expected] of Object.entries(rec)) {
+    const got = sim(test);
+    if (got === expected) { same++; continue; }
+    const why = intended(test);
+    if (why) { planned++; continue; }
+    lines.push(`DIFFERENT  ${test}  Power Ge'ez: ${expected || '(nothing)'}  this keyboard: ${got || '(nothing)'}`);
+  }
+  document.getElementById('t').value = '';
+  const summary = `${Object.keys(rec).length} sequences: ${same} identical, ${planned} intended improvements, ${lines.length} unexpected differences`;
+  document.getElementById('report').textContent = summary + (lines.length ? '\n' + lines.join('\n') : '');
+  window.testSummary = { total: Object.keys(rec).length, same, planned, unexpected: lines.length };
+  return window.testSummary;
+}
+document.getElementById('run').addEventListener('click', runAll);
+</script>
+<script>
+(async () => {
+  const status = document.getElementById('status');
+  try {
+    await keyman.init({ attachType: 'auto' });
+    await keyman.addKeyboards({
+      id: 'amharic_typewriter', name: 'Amharic Typewriter (Unicode)',
+      languages: { id: 'am', name: 'Amharic' },
+      filename: '../build/amharic_typewriter.js?nocache=' + Date.now()
+    });
+    await keyman.setActiveKeyboard('Keyboard_amharic_typewriter', 'am');
+    status.textContent = 'Ready: active keyboard = ' + keyman.getActiveKeyboard();
+    window.kmwReady = true;
+  } catch (e) {
+    status.textContent = 'Failed to load: ' + e;
+    window.kmwError = String(e);
+  }
+})();
+</script>
+</body>
+</html>

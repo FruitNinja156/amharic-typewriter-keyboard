@@ -1,0 +1,14 @@
+# Never publish installers or other binaries (this includes any copy of third-party software).
+*.exe
+*.msi
+*.dll
+
+# Downloaded build tooling (restore with: cd tools/keyman && npm install)
+node_modules/
+
+# Local editor / assistant settings
+.claude/
+
+# OS clutter
+Thumbs.db
+desktop.ini

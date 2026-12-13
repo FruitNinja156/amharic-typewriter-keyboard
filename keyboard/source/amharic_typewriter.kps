@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Package>
+  <System>
+    <KeymanDeveloperVersion>18.0.255.0</KeymanDeveloperVersion>
+    <FileVersion>7.0</FileVersion>
+  </System>
+  <Options>
+    <ReadMeFile>readme.htm</ReadMeFile>
+  </Options>
+  <Info>
+    <Name URL="">Amharic Typewriter (Unicode)</Name>
+    <Version URL="">1.0</Version>
+    <Copyright URL="">MIT License. Compatible with the Power Ge'ez 2010 Typewriter layout; not affiliated with Concepts Data Systems.</Copyright>
+  </Info>
+  <Files>
+    <File>
+      <Name>..\build\amharic_typewriter.kmx</Name>
+      <Description>Keyboard Amharic Typewriter (Unicode)</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.kmx</FileType>
+    </File>
+    <File>
+      <Name>..\build\amharic_typewriter.js</Name>
+      <Description>Keyboard for web and mobile</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.js</FileType>
+    </File>
+    <File>
+      <Name>readme.htm</Name>
+      <Description>How to type</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.htm</FileType>
+    </File>
+  </Files>
+  <Keyboards>
+    <Keyboard>
+      <Name>Amharic Typewriter (Unicode)</Name>
+      <ID>amharic_typewriter</ID>
+      <Version>1.0</Version>
+      <Languages>
+        <Language ID="am">Amharic</Language>
+      </Languages>
+    </Keyboard>
+  </Keyboards>
+</Package>
