@@ -1,6 +1,6 @@
 # Installation guide
 
-Amharic Typewriter (Unicode) runs on **Keyman**, SIL's free keyboard engine. You install Keyman once, then
+Amharic Typewriter runs on **Keyman**, SIL's free keyboard engine. You install Keyman once, then
 add this keyboard. Nothing else is needed: no npm, Python or build tools (those are only for developers
 who rebuild the keyboard).
 
@@ -23,7 +23,7 @@ who rebuild the keyboard).
 
 1. Open Word, Outlook, Excel or any other program.
 2. Press **Win+Space** (or click the language button next to the clock) and choose **Amharic**,
-   keyboard **Amharic Typewriter (Unicode)**.
+   keyboard **Amharic Typewriter**.
 3. Check: type `h`, then `.` then `l`. You should see **ሀሉ**.
 4. Press **Win+Space** again to go back to English.
 
@@ -38,7 +38,7 @@ menu (Keyman Configuration → the keyboard → Help).
 | Problem | Fix |
 |---|---|
 | Letters come out doubled or scrambled | Power Ge'ez (or another Amharic program) is still running. Close it, including its taskbar-tray icon; if needed end `pg2010.exe` in Task Manager. Use one Amharic keyboard at a time. |
-| `h` gives **ህ** and `.` gives **።** (phonetic typing) | Windows' built-in *Amharic Input Method* is being used instead of this keyboard. In **Settings → Time & language → Language & region → Amharic → Language options → Keyboards**, remove *Amharic Input Method* and keep *Amharic Typewriter (Unicode)*. Then sign out and back in. |
+| `h` gives **ህ** and `.` gives **።** (phonetic typing) | Windows' built-in *Amharic Input Method* is being used instead of this keyboard. In **Settings → Time & language → Language & region → Amharic → Language options → Keyboards**, remove *Amharic Input Method* and keep *Amharic Typewriter*. Then sign out and back in. |
 | Nothing Amharic appears in Win+Space | Keyman is not running: start **Keyman** from the Start menu, or sign out and back in. |
 | Boxes or question marks instead of letters | The font has no Ethiopic letters. Switch the text to Nyala or Ebrima. |
 | Caps Lock letters (ሐ ሠ ጸ ዐ) appear unexpectedly | Caps Lock is on. |
@@ -66,16 +66,16 @@ Each release lists SHA-256 checksums. In PowerShell, in the folder where you sav
 Get-FileHash .\amharic_typewriter.kmp -Algorithm SHA256
 ```
 
-The result must match the checksum on the release page. For version 1.0.0:
+The result must match the checksum on the release page. For version 1.0.1:
 
 | File | SHA-256 |
 |---|---|
-| `amharic_typewriter.kmp` | `f1580a93a82a01ddee77b74332c85ee3c2ff4c458e3676c87b5fdd36457785cf` |
-| `amharic_typewriter.js` | `5a7ee3ec370ea2881dec3a4eaffede0b9be9984e6cf20ee88deba9d7eb4d1ff6` |
+| `amharic_typewriter.kmp` | `f810e2ed1cb3d19d28a30f604f575ef221ab5b562fc02f6fb4a32080216d299a` |
+| `amharic_typewriter.js` | `089a184870bbce362d88f73adfdb02ae481e5237e3e7e16a7065a67ddfaf90e7` |
 
 Only download the keyboard from this repository's Releases page.
 
 ## Uninstall
 
-Keyman Configuration → **Keyboard Layouts** → *Amharic Typewriter (Unicode)* → **Uninstall**.
+Keyman Configuration → **Keyboard Layouts** → *Amharic Typewriter* → **Uninstall**.
 Keyman itself can be removed from **Settings → Apps**.

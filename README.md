@@ -1,4 +1,4 @@
-﻿# Amharic Typewriter (Unicode)
+﻿# Amharic Typewriter
 
 A free keyboard for typing Amharic with the **typewriter layout** that many Ethiopian offices learned on
 Power Ge'ez 2010 (its *Typewriter* mode), but producing **real Unicode Ethiopic text**. The text works in

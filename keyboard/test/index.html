@@ -13,7 +13,7 @@
 <script src="https://s.keyman.com/kmw/engine/18.0.255/keymanweb.js" integrity="sha384-ZFNGvH4aHoZLzFhAWkQs/hfarOsHuHkYlDL4VIcBT09eOhReb21a27JjRpBTtvsX" crossorigin="anonymous"></script>
 </head>
 <body>
-<h2>Amharic Typewriter (Unicode) - test bed</h2>
+<h2>Amharic Typewriter - test bed</h2>
 <p>Runs the compiled keyboard (<code>../build/amharic_typewriter.js</code>) in Keyman's web engine, independent of
 Windows input settings. Click in the box and type: <code>h</code> then <code>.</code> <code>l</code> should give ሀሉ.</p>
 <div id="status">Loading Keyman web engine…</div>
@@ -84,7 +84,7 @@ document.getElementById('run').addEventListener('click', runAll);
   try {
     await keyman.init({ attachType: 'auto' });
     await keyman.addKeyboards({
-      id: 'amharic_typewriter', name: 'Amharic Typewriter (Unicode)',
+      id: 'amharic_typewriter', name: 'Amharic Typewriter',
       languages: { id: 'am', name: 'Amharic' },
       filename: '../build/amharic_typewriter.js?nocache=' + Date.now()
     });

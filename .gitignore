@@ -12,3 +12,6 @@ node_modules/
 # OS clutter
 Thumbs.db
 desktop.ini
+
+# Keyman submission build output (rebuild with kmc; never submit it)
+keyman-submission/**/build/

@@ -11,7 +11,7 @@
 | `readme.htm` | The typing guide |
 | `kmp.json`, `kmp.inf` | Package description |
 
-Checked for version 1.0.0:
+Checked for version 1.0.1:
 
 - **No executables, DLLs, installers or fonts** in the package.
 - The package does not ask Keyman to run anything on install (`ExecuteProgram` is empty).
